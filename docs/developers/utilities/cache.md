@@ -53,3 +53,14 @@ Generic parameters:
 - The input data class.
 
 Use `clearAll()` to remove all cached entries. Remove individual entries with `clear(inputData)`.
+
+## TimeCache
+
+This cache stores the data only for a specific period before it is declared invalid and must be recalculated. For this purpose, a TTL (time to live) value in milliseconds is passed to the constructor, indicating how many milliseconds after the calculation the value remains valid. Internally, the time is set using `System.currentTimeMillis()` and this value is also used for verification.
+
+```java
+TimeCache<MyObject> myCache =
+    new TimeCache<>(() -> new MyObject(1, "Hello", true), 200);
+```
+
+In this example, the data is valid for 200ms. If `get()` is called after that time, the data is recalculated. The cache then behaves as if there were no data in memory.

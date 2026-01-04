@@ -11,7 +11,7 @@ This lists contains the current versions of the library. Alternatively, you can 
 
 | Minecraft Version | Mod Loaders | Version |
 | - | - | - |
-| `1.20.1` | Forge/Neoforge, Fabric | `beta-3.0.14` |
+| `1.20.1` | Forge/Neoforge, Fabric | `beta-3.0.15` |
 
 ## Setup
 
