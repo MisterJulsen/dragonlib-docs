@@ -6,12 +6,8 @@ hide:
 # Getting Started
 Welcome to DragonLib 3! This page explains how to add DragonLib to your project.
 
-## Requirements
-This lists contains the current versions of the library. Alternatively, you can search for a version on the CurseForge or Modrinth websites.
-
-| Minecraft Version | Mod Loaders | Version |
-| - | - | - |
-| `1.20.1` | Forge/Neoforge, Fabric | `beta-3.0.15` |
+## Versions
+You can search for a version on the CurseForge or Modrinth websites.
 
 ## Setup
 
