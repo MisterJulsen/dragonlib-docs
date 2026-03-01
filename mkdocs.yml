@@ -1,4 +1,5 @@
 site_name: DragonLib 3 Documentation
+repo_url: https://github.com/MisterJulsen/MC-DragonLib2
 copyright: Copyright &copy; 2025 MrJulsen
 extra:
   social:
@@ -8,6 +9,7 @@ extra:
       link: https://discord.mrjulsen.net
 plugins:
   - search
+  - blog
 markdown_extensions:
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
@@ -25,6 +27,8 @@ markdown_extensions:
   - md_in_html
   - pymdownx.tabbed:
       alternate_style: true
+extra_css:
+  - styles/table-fixes.css
 theme:
   name: material
   features:
